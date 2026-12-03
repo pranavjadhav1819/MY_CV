@@ -1,0 +1,18 @@
+PRANAV — COMBINED PORTFOLIO
+
+PAGE 1
+Open index.html. This is the original animated dotted-portrait landing page.
+Keep cutout.png and dots.bin beside index.html; the animation loads these files.
+
+PAGE 2
+Click “Explore Full Portfolio” to open MY_CV/index.html.
+This contains the MY_CV portfolio sections (academics, projects, skills,
+certifications and contact) and includes navigation back to the portrait page.
+
+IMPORTANT
+Run this folder from a local web server (not file://) for best compatibility
+with browser fetch/WebGL features. For example, from this folder:
+  python -m http.server 8000
+Then visit http://localhost:8000
+
+Original source assets and CSS/JS files are retained in the package.
